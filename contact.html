@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact David's Restaurant — reserve a table, inquire about catering, or find us at 539 Kings Hwy, Brooklyn NY." />
+  <title>Contact | David's Restaurant — Brooklyn, NY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Smart Hours Banner -->
+  <div id="hours-banner" class="hours-banner open" role="banner">
+    <span class="banner-icon">✅</span> Open Now — Dine In, Takeout or Delivery Available
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">David's<span> Restaurant</span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://www.ubereats.com/store/davids-restaurant/U0o1XVDQXSG1w0vltWNvYw" target="_blank" rel="noopener" class="btn-order-nav">Order Online</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="menu">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.ubereats.com/store/davids-restaurant/U0o1XVDQXSG1w0vltWNvYw" target="_blank" rel="noopener" class="btn-order-nav">🛵 Order Online</a>
+  </div>
+
+  <main class="page-content">
+
+    <!-- Page Header -->
+    <div class="contact-hero">
+      <p class="section-label" style="color:rgba(201,168,76,0.7)">Get in Touch</p>
+      <h1>Contact Us</h1>
+      <p>Reserve a table, ask about catering, or just say hello</p>
+    </div>
+
+    <!-- Contact Layout -->
+    <div class="contact-layout">
+
+      <!-- LEFT: Forms -->
+      <div>
+        <!-- Reservation Form -->
+        <div class="form-section" id="reservation">
+          <h2>Reserve a Table</h2>
+          <form data-form="reservation" novalidate>
+            <div class="form-group">
+              <label for="res-name">Full Name *</label>
+              <input type="text" id="res-name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Date *</label>
+                <input type="date" id="res-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="res-time">Time *</label>
+                <input type="time" id="res-time" name="time" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="res-guests">Number of Guests *</label>
+              <select id="res-guests" name="guests" required>
+                <option value="">Select party size</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="9">9 Guests</option>
+                <option value="10">10 Guests</option>
+                <option value="11">11 Guests</option>
+                <option value="12">12 Guests</option>
+                <option value="13">13 Guests</option>
+                <option value="14">14 Guests</option>
+                <option value="15">15 Guests</option>
+                <option value="16">16 Guests</option>
+                <option value="17">17 Guests</option>
+                <option value="18">18 Guests</option>
+                <option value="19">19 Guests</option>
+                <option value="20">20 Guests</option>
+                <option value="20+">20+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-notes">Special Requests</label>
+              <textarea id="res-notes" name="notes" placeholder="Dietary requirements, accessibility needs, special occasions..."></textarea>
+            </div>
+            <button type="submit" class="form-submit">Reserve My Table</button>
+            <div class="form-success" role="alert"></div>
+          </form>
+        </div>
+
+        <!-- Catering Form -->
+        <div class="form-section" id="catering">
+          <h2>Catering Inquiry</h2>
+          <form data-form="catering" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cat-name">Full Name *</label>
+                <input type="text" id="cat-name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="cat-phone">Phone *</label>
+                <input type="tel" id="cat-phone" name="phone" placeholder="(718) 555-0000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cat-email">Email *</label>
+              <input type="email" id="cat-email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cat-type">Event Type *</label>
+                <select id="cat-type" name="event_type" required>
+                  <option value="">Select event type</option>
+                  <option value="seven-brachot">Seven Brachot</option>
+                  <option value="brit-mila">Brit Mila</option>
+                  <option value="private-party">Private Party</option>
+                  <option value="corporate">Corporate Event</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cat-date">Event Date *</label>
+                <input type="date" id="cat-date" name="event_date" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cat-guests">Number of Guests *</label>
+                <input type="number" id="cat-guests" name="guests" placeholder="e.g. 50" min="1" required />
+              </div>
+              <div class="form-group">
+                <label for="cat-budget">Budget Range</label>
+                <select id="cat-budget" name="budget">
+                  <option value="">Select budget</option>
+                  <option value="under-500">Under $500</option>
+                  <option value="500-1000">$500 – $1,000</option>
+                  <option value="1000-2500">$1,000 – $2,500</option>
+                  <option value="2500+">$2,500+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cat-notes">Additional Notes</label>
+              <textarea id="cat-notes" name="notes" placeholder="Tell us about your event, dietary requirements, menu preferences..."></textarea>
+            </div>
+            <button type="submit" class="form-submit">Submit Catering Inquiry</button>
+            <div class="form-success" role="alert"></div>
+          </form>
+        </div>
+      </div>
+
+      <!-- RIGHT: Contact Info -->
+      <div class="contact-info">
+
+        <!-- Phone & Address -->
+        <div class="info-card">
+          <h3>📞 Get in Touch</h3>
+          <div class="info-row">
+            <span class="info-icon">📞</span>
+            <div>
+              <a href="tel:+17189988600" style="font-size:1.3rem;font-weight:700;color:var(--gold)">(718) 998-8600</a>
+              <p style="font-size:0.8rem;color:var(--gray-500);margin-top:2px">Click to call us directly</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">📍</span>
+            <div>
+              <p>539 Kings Hwy</p>
+              <p>Brooklyn, NY 11223</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hours -->
+        <div class="info-card">
+          <h3>🕐 Hours of Operation</h3>
+          <div class="hours-list">
+            <div class="hours-row">
+              <span class="day">Monday</span>
+              <span class="time open">10:30AM – 10:00PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Tuesday</span>
+              <span class="time open">10:30AM – 10:00PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Wednesday</span>
+              <span class="time open">10:30AM – 10:00PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Thursday</span>
+              <span class="time open">10:30AM – 10:00PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Friday</span>
+              <span class="time open">10:00AM – 2:00PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Saturday</span>
+              <span class="time closed">Closed (Shabbat)</span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Sunday</span>
+              <span class="time open">10:30AM – 10:00PM</span>
+            </div>
+          </div>
+          <p style="font-size:0.8rem;color:var(--gray-500);margin-top:1rem">✡️ We observe Shabbat — closed Friday at 2PM through Saturday night</p>
+        </div>
+
+        <!-- Map -->
+        <div class="map-container" aria-label="Map showing David's Restaurant location">
+          <iframe
+            title="David's Restaurant on Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3029.345!2d-73.9633!3d40.6093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c244a1f2c3d5a3%3A0x5c9e14a8d9cef123!2s539%20Kings%20Hwy%2C%20Brooklyn%2C%20NY%2011223!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Order Online -->
+        <div class="info-card">
+          <h3>🛵 Order Online</h3>
+          <p style="font-size:0.88rem;color:var(--gray-500);margin-bottom:1rem">Available for delivery and pickup</p>
+          <div class="contact-order-buttons">
+            <a href="https://www.ubereats.com/store/davids-restaurant/U0o1XVDQXSG1w0vltWNvYw" target="_blank" rel="noopener" class="btn-ubereats" style="font-size:0.9rem;padding:0.75rem 1.5rem">🛵 Uber Eats</a>
+            <a href="https://www.grubhub.com/restaurant/davids-539-kings-highway-brooklyn/14190520" target="_blank" rel="noopener" class="btn-grubhub" style="font-size:0.9rem;padding:0.75rem 1.5rem">🍔 Grubhub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">David's Restaurant</div>
+        <p class="footer-desc">Brooklyn's beloved Kosher Middle Eastern kitchen since 1974. Every dish cooked fresh on site using traditional recipes.</p>
+        <div class="footer-order">
+          <a href="https://www.ubereats.com/store/davids-restaurant/U0o1XVDQXSG1w0vltWNvYw" target="_blank" rel="noopener" class="ue">🛵 Order on Uber Eats</a>
+          <a href="https://www.grubhub.com/restaurant/davids-539-kings-highway-brooklyn/14190520" target="_blank" rel="noopener" class="gh">🍔 Order on Grubhub</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <nav class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#catering">Catering</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-item"><span>📍</span><p>539 Kings Hwy, Brooklyn, NY 11223</p></div>
+          <div class="footer-contact-item"><span>📞</span><a href="tel:+17189988600">(718) 998-8600</a></div>
+          <div class="footer-contact-item"><span>🕐</span><p>Mon–Thu &amp; Sun: 10:30AM–10PM<br>Friday: 10AM–2PM | Sat: Closed</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 David's Restaurant. All rights reserved.</p>
+      <div class="kosher-badge">✡️ Kosher Certified by Vaad Hakashrus of Flatbush</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
